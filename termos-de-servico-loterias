@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Termos de Serviço | Loterias+</title>
+<style>
+body { margin: 0; background: #f4f6f8; color: #263238; font: 16px/1.65 Arial, sans-serif; }
+header { background: #187747; color: white; padding: 24px 20px; }
+header h1 { margin: 0; font-size: 26px; }
+header p { margin: 4px 0 0; }
+main { max-width: 850px; margin: 24px auto; padding: 24px; background: white; border-radius: 10px; }
+h2 { color: #187747; font-size: 20px; margin-top: 28px; }
+a { color: #146b49; overflow-wrap: anywhere; }
+footer { text-align: center; color: #586369; padding: 20px; }
+@media (max-width: 600px) { main { margin: 12px; padding: 18px; } }
+</style>
+</head>
+<body>
+<header>
+<h1>Termos de Serviço</h1>
+<p>Loterias+ — WASTEC Desenvolvimento &amp; Tecnologia</p>
+</header>
+<main>
+<p><strong>Última atualização:</strong> 28 de dezembro de 2026.</p>
+<p><strong>Aplicativo:</strong> Loterias+<br><strong>Identificador Android:</strong> com.wastec.loterias.plus</p>
+<h2>1. Objeto e utilização</h2>
+<p>O Loterias+ é um aplicativo independente, desenvolvido pela WASTEC Desenvolvimento &amp; Tecnologia, que oferece ferramentas de consulta de resultados públicos, geração de combinações, organização e conferência pessoal de jogos das loterias. Estes termos descrevem as condições de uso do aplicativo. Leia-os antes de utilizar seus recursos.</p>
+<h2>2. Independência e natureza informativa</h2>
+<p>O Loterias+ não é um aplicativo oficial da Caixa Econômica Federal, não é patrocinado, autorizado ou administrado pela instituição e não representa qualquer órgão governamental. A referência às modalidades de loteria tem finalidade informativa e de identificação.</p>
+<p>O aplicativo não vende, registra perante a operadora nem intermedeia apostas reais, não recebe valores destinados a apostas e não paga ou distribui prêmios. Um registro realizado no aplicativo não constitui bilhete oficial ou comprovante de aposta.</p>
+<h2>3. Público e uso responsável</h2>
+<p>O aplicativo destina-se exclusivamente a pessoas com 18 anos completos ou mais. O usuário deve respeitar a legislação aplicável e utilizar o aplicativo de forma lícita e responsável.</p>
+<p>As ferramentas de geração e organização de combinações não preveem resultados, não garantem premiação e não aumentam por si mesmas a chance de uma combinação ser sorteada. Loterias envolvem risco de perda financeira; o aplicativo não incentiva o usuário a gastar dinheiro.</p>
+<h2>4. Resultados e conferências</h2>
+<p>Os resultados, cálculos, estatísticas e conferências têm finalidade informativa e auxiliar. Podem ocorrer atrasos, divergências, erros de entrada de dados ou indisponibilidade dos serviços de consulta. Antes de tomar decisões ou solicitar prêmios, confira as informações e os bilhetes nos canais oficiais da operadora da loteria. Em caso de divergência, a informação oficial é a referência para validação de resultados e premiações.</p>
+<h2>5. Gratuidade e publicidade</h2>
+<p>Na versão atual, o aplicativo é disponibilizado gratuitamente e pode exibir anúncios fornecidos pelo Google AdMob. O acesso a serviços ou páginas de terceiros pode estar sujeito às respectivas condições de uso e políticas de privacidade. O usuário não é obrigado a contratar produtos ou serviços anunciados para utilizar os recursos gratuitos do aplicativo.</p>
+<h2>6. Dados locais e privacidade</h2>
+<p>Os registros pessoais do aplicativo são mantidos localmente no dispositivo, conforme descrito na Política de Privacidade. O usuário pode utilizar as opções de backup disponíveis para preservar seus registros, especialmente antes de desinstalar o aplicativo ou trocar de dispositivo.</p>
+<p>Informações sobre o tratamento de dados, publicidade, segurança e contato estão disponíveis na <a href="politica-privacidade-loterias.html">Política de Privacidade do Loterias+</a>.</p>
+<h2>7. Disponibilidade e atualizações</h2>
+<p>O aplicativo poderá receber atualizações, correções e melhorias. Recursos que dependem da Internet podem ficar temporariamente indisponíveis. Eventuais mudanças relevantes serão informadas de maneira adequada, respeitados os direitos do usuário e a legislação aplicável.</p>
+<h2>8. Propriedade intelectual e uso permitido</h2>
+<p>Os elementos próprios do aplicativo pertencem aos seus respectivos titulares. Marcas e referências de terceiros permanecem de titularidade de seus proprietários. O usuário pode utilizar o aplicativo de acordo com sua finalidade, sem prejuízo das permissões e dos direitos previstos em lei.</p>
+<h2>9. Responsabilidade e direitos do consumidor</h2>
+<p>O aplicativo é uma ferramenta auxiliar e não substitui a conferência oficial dos resultados ou a validação de bilhetes. O desenvolvedor responde nos limites da legislação aplicável. Nenhuma disposição destes termos exclui ou restringe direitos irrenunciáveis do consumidor, obrigações legais do fornecedor ou mecanismos de reparação previstos em lei.</p>
+<h2>10. Alterações e contato</h2>
+<p>Estes termos poderão ser atualizados para refletir alterações no aplicativo ou nos requisitos legais. A data da versão será indicada no início da página.</p>
+<p>Para dúvidas, sugestões, reclamações ou solicitações relacionadas ao aplicativo, entre em contato com o desenvolvedor:</p>
+<p>WASTEC Desenvolvimento &amp; Tecnologia<br><a href="mailto:wilsonwasj@gmail.com">wilsonwasj@gmail.com</a></p>
+</main>
+<footer>Loterias+ | WASTEC Desenvolvimento &amp; Tecnologia</footer>
+</body>
+</html>
